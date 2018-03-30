@@ -38,4 +38,4 @@ Automation script for implementing Azure SQL Always encrypted feature on SQL Tab
 * Applies encryption changes on each database object as per the configuration json. 
 * If the data in the column already exist then the data is encrypted else the script simply changes the schema to only allow encrypted values to be stored and retrieved from the database.
 
-__ In order to enter / retrieve the data from the database, use the SqlColumnEncryptionAzureKeyVaultProvider in the client application so that the data can be encrypted and decrypted by the client application.
+**_In order to enter / retrieve the data from the database, use the SqlColumnEncryptionAzureKeyVaultProvider in the client application so that the data can be encrypted and decrypted by the client application._**
